@@ -1,11 +1,11 @@
 {
-  "tag_name": "1.8.19",
+  "tag_name": "1.8.20",
   "assets": [
     {
-      "name": "Setup-SistemaGEM-v1.8.19.exe",
-      "browser_download_url": "https://github.com/neddles01/SistemaGEM-Releases/releases/download/1.8.19/Setup-SistemaGEM-v1.8.19.exe",
-      "size": 307049993,
-      "digest": "sha256:e7aaa30943bd8bcca782bdbf51690b99d66da49eab49c3a8213222db802e2a4b"
+      "name": "Setup-SistemaGEM-v1.8.20.exe",
+      "browser_download_url": "https://github.com/neddles01/SistemaGEM-Releases/releases/download/1.8.20/Setup-SistemaGEM-v1.8.20.exe",
+      "size": 307053251,
+      "digest": "sha256:011decdb5586742f45acba4760bf465a8e4836f9c6721cf5e834aa7700a14ad1"
     }
   ]
 }
