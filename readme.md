@@ -1,15 +1,9 @@
 # neddlesSY — releases
 
-A edição Full está na versão **1.8.20**, com rechecagem do efeito antes de repetir buffs comuns.
+A edição Full está na versão **1.8.21**, com o botão **Fixar HUD** para restaurar a moldura e as barras padrão do BPT após a atualização de Natal. [Patchnotes e instaladores](https://github.com/neddles01/SistemaGEM-Releases/releases/tag/1.8.21)
 
-[Patchnotes e instaladores da 1.8.20](https://github.com/neddles01/SistemaGEM-Releases/releases/tag/1.8.20)
+Feche o neddlesSY e abra novamente pelo atalho da edição Full para atualizar automaticamente. Para atualização manual, execute `Setup-neddlesSY-v1.8.21.exe` sobre a instalação existente. `Setup-SistemaGEM-v1.8.21.exe` tem os mesmos bytes e atende aos atualizadores antigos. Os hashes estão em `SHA256SUMS.txt`.
 
-Antes de repetir um buff comum sem confirmação, o macro faz duas novas leituras do ícone. Uma confirmação tardia usa o horário do clique original. Se o efeito ainda estiver ativo e longe do fim, o macro adia o clique.
+Após atualizar, clique em **Fixar HUD** no topo do sistema. Confira a pasta do BPT, feche o Priston Tale e o launcher e confirme. Abra o jogo novamente após a confirmação.
 
-Feche o macro e abra pelo atalho da edição Full para receber a atualização.
-Para atualização manual, execute `Setup-neddlesSY-v1.8.20.exe` como administrador
-sobre a instalação existente. `Setup-SistemaGEM-v1.8.20.exe` é o arquivo idêntico
-usado por atualizadores antigos. Os hashes estão em `SHA256SUMS.txt`.
-
-A edição Full usa texturas normais dos monstros e roda na CPU. A edição Low
-Engine é distribuída em seu próprio canal.
+A edição Low Engine tem seu próprio canal de atualização.
